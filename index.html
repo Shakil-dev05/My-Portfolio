@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio | MERN Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Brand Name - User cannot edit -->
+            <div class="brand">My Portfolio</div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#profile" onclick="closeMenu()">Home</a></li>
+                <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+                <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
+                <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Profile Section -->
+    <section class="profile-section" id="profile">
+        <div class="container">
+            <div class="profile-content">
+                <div class="profile-text">
+                    <span class="profile-tag">MERN STACK DEVELOPER</span>
+                    <h1 class="profile-title">
+                        <!-- User cannot edit greeting -->
+                        <span>Hello, I'm</span><br>
+                        <!-- User cannot edit name -->
+                        <span class="gradient-text">Asraful islam Shakil</span>
+                    </h1>
+                    <!-- User cannot edit description -->
+                    <p class="profile-subtitle">
+                        A passionate MERN Stack Developer specializing in building exceptional digital experiences. 
+                        I create robust, scalable web applications using modern technologies like React, Node.js, 
+                        and MongoDB. Let's build something amazing together!
+                    </p>
+                    <div class="profile-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="profile-image-wrapper">
+                    <div class="profile-image-container">
+                        <div class="profile-corner-top-right"></div>
+                        <div class="profile-corner-bottom-left"></div>
+                        <div class="profile-image-border"></div>
+                        <!-- ✏️ এখানে আপনার ছবির পাথ দিন -->
+                        <img src="profile img/PROFILE.jpeg" alt="Profile" class="profile-image" id="profileImagePlaceholder" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="profile-placeholder" style="display: none;">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="profile-status-badge">
+                            <span class="status-dot"></span>
+                            <span>Available for Work</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">MY EXPERTISE</p>
+                <h2 class="section-title">Technical Skills</h2>
+                <p class="section-description">
+                    My expertise in MERN Stack technologies and modern development tools
+                </p>
+            </div>
+            
+            <div class="skills-grid">
+                <!-- ✏️ Skills এডিট করতে পারবেন -->
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">HTML</span>
+                        <span class="skill-percentage">60%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="60"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">CSS</span>
+                        <span class="skill-percentage">65%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="65"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">JavaScript</span>
+                        <span class="skill-percentage">30%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="30"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">PORTFOLIO</p>
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-description">
+                    Click on any project card to visit the live demo
+                </p>
+                <div class="project-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">6</div>
+                        <div class="stat-label">Total Projects</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" style="color: var(--secondary);">3</div>
+                        <div class="stat-label">Featured</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" style="color: var(--accent);">100%</div>
+                        <div class="stat-label">MERN Stack</div>
+                    </div>
+                </div>
+            </div>
+         
+            <div class="projects-grid" id="projectsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+             
+                <h2 class="footer-title">Let's Work Together</h2>
+                <p class="footer-subtitle">
+                    I'm always interested in hearing about new projects and opportunities. 
+                    Feel free to reach out if you'd like to collaborate!
+                </p>
+                
+              
+                <div class="social-icons">
+                    <a href="https://github.com/Shakil-dev05" class="social-icon github" title="GitHub" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/asraful-islam-shakil-a51334373/" class="social-icon linkedin" title="LinkedIn" target="_blank">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://x.com/Asraful18641" class="social-icon twitter" title="Twitter" target="_blank">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://www.facebook.com/asraful.islam.shakil.605449" class="social-icon facebook" title="Facebook" target="_blank">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="mailto:asrafulislamshakil2004@gmail.com" class="social-icon email" title="Email" target="_blank">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+
+                <div class="footer-bottom">
+                  
+                    <p>© 2026 Asraful Islam Shakil. Crafted with ❤️ and Code.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
